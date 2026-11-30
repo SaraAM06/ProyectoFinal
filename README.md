@@ -12,6 +12,6 @@ Pipeline de ingeniería de datos *end-to-end* desplegado en **Databricks** sobre
   * `03_silver.ipynb`: Limpieza, tipado estricto, normalización de categorías, imputación de tiempos de entrega y validación de integridad referencial (`silver_customers` y `silver_orders_shipments`).
   * `04_gold.ipynb`: Construcción de los tres Datamarts de negocio (`gold_dm_sales_performance`, `gold_dm_logistics_sla` y `gold_dm_customer_360_rfm`).
   * `05_optimize.ipynb`: Optimización de almacenamiento Delta Lake mediante `OPTIMIZE` y `ZORDER BY` sobre las tablas Gold.
-  * `Caso_Practico_Medallion_Completo.ipynb`: Notebook unificado con todas las celdas ejecutadas y salidas visibles.
+  * `Caso_Practico_Medallion_Polyglot.ipynb`: Notebook unificado con todas las celdas ejecutadas y salidas visibles.
 * **`powerbi/iberian_logistics.pbix`**: Cuadro de mando interactivo de 3 páginas conectado a los Datamarts de la capa Gold.
 * **`evidencias/`**: Capturas de pantalla que verifican la ingesta en streaming, el despliegue del Job en producción, las consultas SQL y el dashboard de Power BI.
